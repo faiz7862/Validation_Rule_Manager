@@ -129,3 +129,16 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+---
+
+## Java Backend API (Sample Task)
+
+A Java Spring Boot backend implementation for item management is available in [`backend/`](backend/README.md).
+
+It includes:
+- Item model (`id`, `name`, `description`, `price`, `category`)
+- In-memory storage
+- REST endpoints for add/get-by-id
+- Input validation and error handling
+- Run/deploy instructions
